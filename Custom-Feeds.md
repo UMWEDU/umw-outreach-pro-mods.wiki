@@ -1,5 +1,16 @@
 This feature allows you to use the Views plugin to output completely custom Atom feeds within your WordPress site.
 
+## Menu
+
+* [Usage](#Usage)
+* [Resources and Caching](#Resources-and-Caching)
+* [Source](#Source)
+* [Current Custom Feeds](#Current-Custom-Feeds)
+    * [An Employee](#An-Employee)
+    * [All Buildings](#All-Buildings)
+    * [All Departments](#All-Departments)
+    * [All Employees](#All-Employees)
+
 ## Usage
 
 To begin using this feature, you should create a new post type with a slug of atom-feed. We recommend using the Types plugin to generate the post type.
