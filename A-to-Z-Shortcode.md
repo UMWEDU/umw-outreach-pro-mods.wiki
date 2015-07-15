@@ -8,7 +8,7 @@ The A to Z shortcode can be used to output an alphabetical list of pieces of con
 By default, this shortcode will output a list of all **posts**, sorted according to their title, in ascending order (a-z). The format of the items in the list will be: 
 
 ```html
-'<a href="{post URL}" title="{post title}">{post title}</a>'
+<p class="atoz-item"><a href="{post URL}" title="{post title}">{post title}</a></p>
 ```
 
 ### Parameters
@@ -32,3 +32,30 @@ By default, this shortcode will output a list of all **posts**, sorted according
 * ``child_of`` - if you would like to only retrieve content pieces that are hierarchical children of a specific piece of content, you can specify that desired parent ID
 * ``numberposts`` - the total number of items to be listed (leave set to -1 in order to retrieve all results)
 * ``reverse`` - if set to ``1`` or ``true``, this will reverse the order of the list (z-a instead of a-z)
+
+## Additional Notes
+
+Because these lists can sometimes require a long, intensive query or set of queries, the results are cached for a short period of time, as defined by the ``$transient_timeout`` property of the ``UMW_Outreach_Mods_Sub`` object. Any time an item used within an A-to-Z shortcode is edited or published, the transient can be purged automatically.
+
+To do so, you should hook into the ``umw-types-that-clear-atoz-transients`` filter and add the additional post type to the list of post types that purge those transients. The list of post types that automatically purge the transients is currently set to:
+
+```php
+array(
+    'employee', 
+    'building', 
+    'department'
+);
+```
+
+You can use the ``umw-types-that-clear-atoz-transients`` filter to add to that array or remove items from that array if they're no longer necessary.
+
+## Source
+
+All of these methods are contained within [the ``UMW_Outreach_Mods_Sub`` class](https://github.com/UMWEDU/umw-outreach-pro-mods/blob/master/classes/class-umw-outreach-mods-sub.php).
+
+The related methods are as follows:
+
+* ``do_atoz_shortcode( $args=array() )``
+* ``do_alpha_link( $letter )``
+* ``do_generic_alpha_wrapper( $value )``
+* ``clear_atoz_transients()``
