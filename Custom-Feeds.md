@@ -40,9 +40,17 @@ You should format the URL in the following manner to retrieve a single employee:
 
 **Related Views**
 
-* This feed uses the ``Feed - Individual Employee`` View as the top-level wrapper
-* The ``Feed - Individual Employee`` View uses the ``Loop item in Feed - All Employees`` Content Template as the meat of the ``<entry>``
-* The ``Loop item in Feed - All Employees`` Content Template uses the ``Employee - Large with News`` Content Template to generate the meat of the ``<content>`` field
+This feed uses the ``Feed - Individual Employee`` View as the top-level wrapper
+
+The ``Feed - Individual Employee`` View uses the ``Loop item in Feed - All Employees`` Content Template as the meat of the ``<entry>``. 
+
+_The **``Loop item in Feed - All Employees`` Content Template** is also used as the meat of the ``<entry>`` element within the [All Employees feed](#All-Employees) described below. Edits to this Content Template will effect the entire formatting of entries within this feed and the All Employees feed._
+
+The ``Loop item in Feed - All Employees`` Content Template uses the ``Employee - Large with News`` Content Template to generate the meat of the ``<content>`` field. 
+
+_The **``Employee - Large with News`` Content Template** is also currently used for displaying individual employee profiles on the Directory website, as well as the ``<content>`` element within the [All Employees feed](#All-Employees) described below. Edits to this Content Template will effect the ``<content>`` element within this feed, the ``<content>`` element within the All Employees feed, and the main content of an individual employee on the website._
+
+The ``Employee - Large with News`` Content Template currently uses the ``Contact Info`` Content Template, the ``Academic Background`` Content Template and the ``In The News`` Content Template.
 
 ### All Buildings
 
@@ -66,3 +74,10 @@ You should use the following URL format to retrieve multiple specific buildings 
 
 **Related Views**
 
+This feed uses the ``Feed - All Buildings`` View as the top-level wrapper.
+
+The ``Feed - All Buildings`` View uses the ``Loop item in Feed - All Buildings`` Content Template to render the meat of the ``<entry>`` elements within the feed.
+
+The ``Loop item in Feed - All Buildings`` Content Template uses the ``Single Building`` View to render the meat of the ``<content>`` elements within each entry.
+
+_The **``Single Building`` Content Template** is also used to display individual Buildings within the Directory website. Any edits made to this Content Template will effect the ``<content>`` elements within this feed, as well as the display of individual Buildings within the website._
