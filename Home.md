@@ -33,7 +33,7 @@ The main function of this plugin is to implement the global header and footer us
 This plugin implements quite a few different sets of functionality. Below are links explaining how each of these features can be used.
 
 * [A to Z Shortcode](A-to-Z-Shortcode)
-* Custom Feeds
+* [Custom Feeds](Custom-Feeds)
 * Global Header & Footer
 * Custom Directory Archive Layouts
 
