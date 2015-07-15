@@ -81,3 +81,33 @@ The ``Feed - All Buildings`` View uses the ``Loop item in Feed - All Buildings``
 The ``Loop item in Feed - All Buildings`` Content Template uses the ``Single Building`` View to render the meat of the ``<content>`` elements within each entry.
 
 _The **``Single Building`` Content Template** is also used to display individual Buildings within the Directory website. Any edits made to this Content Template will effect the ``<content>`` elements within this feed, as well as the display of individual Buildings within the website._
+
+### All Departments
+
+**URL Format**
+
+You should use the following URL to retrieve the complete list of Departments:
+
+``http://umwwebmaster.wpengine.com/directory/atom-feed/all-departments/``
+
+You should use the following URL format to retrieve a specific Department (in this example, the Department with an ID of 547 is Facilities):
+
+``http://umwwebmaster.wpengine.com/directory/atom-feed/all-departments/?department-ids=547``
+
+You should use the following URL format to retrieve multiple specific buildings (in this example, the Department with an ID of 547 is Facilities, and the Department with an ID of 610 is Business Services):
+
+``http://umwwebmaster.wpengine.com/directory/atom-feed/all-departments/?department-ids[]=547&department-ids[]=610``
+
+**Related Views**
+
+This feed uses the ``Feed - All Departments`` View as the top-level wrapper.
+
+The ``Feed - All Departments`` View uses the ``Loop item in Feed - All Departments`` Content Template to render the meat of the ``<entry>`` elements within the feed.
+
+The ``Loop item in Feed - All Departments`` Content Template uses the ``Individual Department`` Content Template to render the meat of the ``<content>`` element within each entry.
+
+_The **``Individual Department`` Content Template** is also used as the main template for individual Departments on the website. Any edits made to this Content Template will effect the ``<content>`` elements within this feed, as well as the main display page for individual Departments on the website._
+
+**Additional Note**
+
+At this time, although Departments are hierarchical, the various Views used to display them (within the custom feed or on the website) do not traverse that hierarchy. Therefore, if an employee belongs to the "University Relations and Communications" department, which is a child of the "Advancement and University Relations" department, those employees will not show up on the root page for "Advancement and University Relations".
