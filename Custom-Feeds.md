@@ -18,6 +18,10 @@ When you create a new Atom Feed post, the content of that post should be made up
 </entry>
 ```
 
+## Resources and Caching
+
+These feeds can tend to be extremely resource-intensive, and every effort should be made to balance performance and accuracy. Therefore, it is recommended that the contents of these feeds be cached for extended periods of time by utilizing unique transients for each feed.
+
 ## Source
 
 All of the methods related to this functionality can be found in the [``UMW_Outreach_Mods_Sub`` class](https://github.com/UMWEDU/umw-outreach-pro-mods/blob/master/classes/class-umw-outreach-mods-sub.php). The methods used for this functionality are:
@@ -84,6 +88,10 @@ _The **``Single Building`` Content Template** is also used to display individual
 
 ### All Departments
 
+This feed is intended to display a complete list of all departments in the directory.
+
+It can, optionally, be filtered to display only a specific department(s) by using the ``department-ids`` URL parameter.
+
 **URL Format**
 
 You should use the following URL to retrieve the complete list of Departments:
@@ -111,3 +119,37 @@ _The **``Individual Department`` Content Template** is also used as the main tem
 **Additional Note**
 
 At this time, although Departments are hierarchical, the various Views used to display them (within the custom feed or on the website) do not traverse that hierarchy. Therefore, if an employee belongs to the "University Relations and Communications" department, which is a child of the "Advancement and University Relations" department, those employees will not show up on the root page for "Advancement and University Relations".
+
+### All Employees
+
+This feed is intended to display a complete list of all employees in the directory.
+
+It can, optionally, be filtered to display only employees within a specific building by using the ``building-ids`` URL parameter.
+
+**URL Format**
+
+You should use the following URL to retrieve the complete list of employees:
+
+``http://umwwebmaster.wpengine.com/directory/atom-feed/all-employees/``
+
+You should use the following URL format to retrieve all employees within a specific building (in this example, the Building with an ID of 67 is Eagle Village):
+
+``http://umwwebmaster.wpengine.com/directory/atom-feed/all-employees/?building-ids=67``
+
+You should use the following URL format to retrieve all employees within multiple specific buildings (in this example, the Building with an ID of 67 is Eagle Village, and the building with an ID of 2890 is Gari Melcher's Home & Studio):
+
+``http://umwwebmaster.wpengine.com/directory/atom-feed/all-employees/?building-ids[]=67&building-ids[]=2890``
+
+**Related Views**
+
+This feed uses the ``Feed - All Employees`` View as the top-level wrapper.
+
+The ``Feed - All Employees`` View uses the ``Loop item in Feed - All Employees`` Content Template to render the meat of the ``<entry>`` elements within the feed.
+
+_The **``Loop item in Feed - All Employees`` Content Template** is also used as the meat of the ``<entry>`` element within the [An Employee feed](#An-Employee) described above. Edits to this Content Template will effect the entire formatting of entries within this feed and the An Employee feed._
+
+The ``Loop item in Feed - All Employees`` Content Template uses the ``Employee - Large with News`` Content Template to generate the meat of the ``<content>`` field. 
+
+_The **``Employee - Large with News`` Content Template** is also currently used for displaying individual employee profiles on the Directory website, as well as the ``<content>`` element within the [An Employee feed](#An-Employee) described above. Edits to this Content Template will effect the ``<content>`` element within this feed, the ``<content>`` element within the An Employee feed, and the main content of an individual employee on the website._
+
+The ``Employee - Large with News`` Content Template currently uses the ``Contact Info`` Content Template, the ``Academic Background`` Content Template and the ``In The News`` Content Template.
