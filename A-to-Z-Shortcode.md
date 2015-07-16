@@ -32,6 +32,8 @@ By default, this shortcode will output a list of all **posts**, sorted according
 * ``child_of`` - if you would like to only retrieve content pieces that are hierarchical children of a specific piece of content, you can specify that desired parent ID
 * ``numberposts`` - the total number of items to be listed (leave set to -1 in order to retrieve all results)
 * ``reverse`` - if set to ``1`` or ``true``, this will reverse the order of the list (z-a instead of a-z)
+* ``tax_name`` & ``tax_term`` - if you would like to limit the results to posts with a specific taxonomy term, you should specify the slug of the taxonomy to which that term belongs as the ``tax_name`` parameter, and the slug or ID of the term you want to use as the ``tax_term`` parameter. For instance, to limit the results to employees with the "employee-type" of "faculty", you would use ``[atoz post_type="employee" tax_name="employee-type" tax_term="faculty"]``
+* Custom parameters - in addition, there is preliminary support for custom parameters. Any unrecognized key/value pair will first be tested to see if the key is a registered taxonomy within the site; if it is, then the value is used as the term (so, ``[atoz post_type="employee" employee-type="faculty"]`` should, theoretically, be equivalent to ``[atoz post_type="employee" tax_name="employee-type" tax_term="faculty"]``. If the key is not a registered taxonomy, then the query will attempt to process the key/value pair as a meta/custom field query. For instance, if you wanted to find only employees where the wpcf-phd field was set to 1, you would use ``[atoz post_type="employee" wpcf-phd=1]``. Again, support for this feature is still very limited, so use it at your own risk.
 
 ## Additional Notes
 
