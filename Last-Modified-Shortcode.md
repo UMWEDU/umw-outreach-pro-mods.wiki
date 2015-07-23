@@ -21,11 +21,10 @@ The wpv-last-modified shortcode is handled by a single method contained within [
 The related method is ``wpv_last_modified( $atts=array() )``
 
 ### Related Code
-* @uses get_post_modified_time() to retrieve the modification date of a non-current post
-* @uses get_the_modified_date() to retrieve the modification date of the current post
-* @uses get_option( 'date_format' ) to retrieve the default date format
-* @uses shortcode_atts() to sanitize the list of attributes
-* @uses apply_filters( 'get_the_modified_date' ) to format the date of a non-current post
-
-* @param array $atts the array of shortcode attributes
+* @uses ``get_post_modified_time()`` to retrieve the modification date of a non-current post
+* @uses ``get_the_modified_date()`` to retrieve the modification date of the current post
+* @uses ``get_option( 'date_format' )`` to retrieve the default date format
+* @uses ``shortcode_atts()`` to sanitize the list of attributes
+* @uses ``apply_filters( 'get_the_modified_date' )`` to format the date of a non-current post
+* @param array ``$atts`` the array of shortcode attributes
 * @return string the modification date
