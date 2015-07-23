@@ -36,7 +36,7 @@ This plugin implements quite a few different sets of functionality. Below are li
 * [Custom Feeds](Custom-Feeds)
 * [Last Modified Shortcode](Last-Modified-Shortcode)
 * [Current URL Shortcode](Current-URL-Shortcode)
-* Current Date Shortcode
+* [Current Date Shortcode](Current-Date-Shortcode)
 * Global Header & Footer
 * Custom Directory Archive Layouts
 
