@@ -13,7 +13,7 @@ By default, this shortcode will output a list of all **posts**, sorted according
 
 ### Parameters
 
-``[atoz post_type="page" field="name" view="52" child_of="17" numberposts="50" reverse="true"]``
+``[atoz post_type="page" field="name" view="52" child_of="17" numberposts="50" reverse="true" return_link="false" alpha_links="false"]``
 
 * ``post_type`` - the content type to be listed
 * ``field`` - the field by which the items should be ordered. If the item indicated is not in the list below, the query will assume that it is a custom field, and attempt to sort according to that.
@@ -33,6 +33,8 @@ By default, this shortcode will output a list of all **posts**, sorted according
 * ``numberposts`` - the total number of items to be listed (leave set to -1 in order to retrieve all results)
 * ``reverse`` - if set to ``1`` or ``true``, this will reverse the order of the list (z-a instead of a-z)
 * ``tax_name`` & ``tax_term`` - if you would like to limit the results to posts with a specific taxonomy term, you should specify the slug of the taxonomy to which that term belongs as the ``tax_name`` parameter, and the slug or ID of the term you want to use as the ``tax_term`` parameter. For instance, to limit the results to employees with the "employee-type" of "faculty", you would use ``[atoz post_type="employee" tax_name="employee-type" tax_term="faculty"]``
+* ``return_link`` (since 2015-07-29) - If you set this 0/false, then the "Return to Top" links will not show up below each section of the list
+* ``alpha_links`` (since 2015-07-29) - If you set this to 0/false, then the links to each individual letter section will not appear at the top of the list.
 * Custom parameters - in addition, there is preliminary support for custom parameters. Any unrecognized key/value pair will first be tested to see if the key is a registered taxonomy within the site; if it is, then the value is used as the term (so, ``[atoz post_type="employee" employee-type="faculty"]`` should, theoretically, be equivalent to ``[atoz post_type="employee" tax_name="employee-type" tax_term="faculty"]``. If the key is not a registered taxonomy, then the query will attempt to process the key/value pair as a meta/custom field query. For instance, if you wanted to find only employees where the wpcf-phd field was set to 1, you would use ``[atoz post_type="employee" wpcf-phd=1]``. Again, support for this feature is still very limited, so use it at your own risk.
 
 ## Additional Notes
