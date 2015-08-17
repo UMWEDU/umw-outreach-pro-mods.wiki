@@ -23,3 +23,5 @@ if ( ! defined( 'UMW_IS_ROOT' ) )
 ```
 
 ## Source
+
+The source functions for the global header & footer are located in two separate files. One file defines the main class `UMW_Outreach_Mods_Sub` and is used anywhere the global header & footer should appear. The second file defines a child class `UMW_Outreach_Mods` which is only used on the root site.
