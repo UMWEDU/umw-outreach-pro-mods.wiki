@@ -37,7 +37,7 @@ This plugin implements quite a few different sets of functionality. Below are li
 * [Last Modified Shortcode](Last-Modified-Shortcode)
 * [Current URL Shortcode](Current-URL-Shortcode)
 * [Current Date Shortcode](Current-Date-Shortcode)
-* Global Header & Footer
+* [Global Header & Footer](Global-Header-&-Footer)
 * Custom Directory Archive Layouts
 
 ## Changelog ##
