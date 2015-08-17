@@ -1,0 +1,1 @@
+The `wpv-tel-link` shortcode allows users to output a formatted telephone number, wrapped in a tel link element within a View.
