@@ -40,6 +40,7 @@ This plugin implements quite a few different sets of functionality. Below are li
 * [Telephone Link Shortcode](Telephone-Link-Shortcode)
 * [Global Header & Footer](Global-Header-&-Footer)
 * [Custom Directory Archive Layouts](Custom-Directory-Archive-Layouts)
+* [Additional Miscellaneous Features](Additional-Miscellaneous-Features)
 
 ## Changelog ##
 
