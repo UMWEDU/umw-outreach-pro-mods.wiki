@@ -28,7 +28,7 @@ By default, this shortcode will output a list of all **posts**, sorted according
     * 'comment_count'
     * 'menu_order'
     * 'post__in'
-* ``view`` - if you are using the [Views plugin](https://wp-types.com/home/views-create-elegant-displays-for-your-content/), you can specify the ID of a view that will be used as the template for each item within the list.
+* ``view`` - if you are using the [Views plugin](https://wp-types.com/home/views-create-elegant-displays-for-your-content/), you can specify the ID of a view that will be used as the template for each item within the list.<sup>[1](#footnote-1)</sup>
 * ``child_of`` - if you would like to only retrieve content pieces that are hierarchical children of a specific piece of content, you can specify that desired parent ID
 * ``numberposts`` - the total number of items to be listed (leave set to -1 in order to retrieve all results)
 * ``reverse`` - if set to ``1`` or ``true``, this will reverse the order of the list (z-a instead of a-z)
@@ -63,3 +63,6 @@ The related methods are as follows:
 * ``do_alpha_link( $letter )``
 * ``do_generic_alpha_wrapper( $value )``
 * ``clear_atoz_transients()``
+
+## Footnotes
+1. <a name="footnote-1">In Views 1.11, the Views team introduced a `<div>` wrapper around every View that's rendered. Within this plugin, any content rendered within the View that's used as a template for individual list items will not include that wrapper `<div>`.</a>
