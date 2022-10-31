@@ -1,0 +1,5 @@
+*   [Header & Navigation](https://codeandtheory.atlassian.net/wiki/spaces/M/pages/3409641582)
+*   [Footer](https://codeandtheory.atlassian.net/wiki/spaces/M/pages/3410034927/Footer)
+*   [Sidebar navigation](https://codeandtheory.atlassian.net/wiki/spaces/M/pages/3410952280/Sidebar+navigation)
+*   [Sidebar block](https://codeandtheory.atlassian.net/wiki/spaces/M/pages/3410427996/Sidebar+block)
+*   [Breadcrumb](https://codeandtheory.atlassian.net/wiki/spaces/M/pages/3410853932/Breadcrumb)
